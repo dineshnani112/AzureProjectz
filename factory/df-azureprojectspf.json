@@ -1,0 +1,16 @@
+{
+	"name": "df-azureprojectspf",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "87e9b685-ac15-45d0-8c85-7fdfdc3c6ade",
+		"tenantId": "9f772dbf-bd07-4d9f-a83a-dade9f9afdec"
+	}
+}
